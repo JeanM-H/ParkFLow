@@ -1,0 +1,7 @@
+# .gitignore
+
+# 1. Dependencias y archivos temporales de Node
+/node_modules
+
+# 2. Archivos de configuracion local y credenciales
+.env
